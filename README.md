@@ -1,64 +1,47 @@
-# 👋 Hey, I'm Ulwazi Mapukata
+# Hey, I'm Ulwazi Mapukata 👋🏾
 
-**Software Engineer | Technical Lead | Founder & Director at [Fakade Innovations](https://fakade.co.za) | Building [M-Works™](https://m-works.co.za)**
+**Software Engineer · Technical Lead · Builder**
 
-I build software that solves practical business problems.
+I'm a software engineer from South Africa with over 14 years of experience, including 11 years at Absa Bank, where I worked on enterprise financial systems and eventually led engineering initiatives.
 
-With 11+ years of experience in software engineering, I've worked on enterprise fintech platforms, high-volume transaction systems, distributed applications and business-critical infrastructure.
+What I enjoy most is building software that people actually use. I'm drawn to the everyday problems we tend to accept as normal, and I like figuring out whether technology can make those things a little easier.
 
-Today, my focus is on designing and building practical software products, platforms and integrations that reduce operational complexity and help businesses get more done.
+My background is in enterprise engineering, but my curiosity extends well beyond it. I'm as interested in building a small, useful application as I am in designing a complex distributed system.
 
-I'm particularly interested in the intersection of **software architecture, automation, open-source technology and applied AI**.
+## What I'm working on
 
-## 🔧 Technology & Tools
+I founded [Fakade Innovations](https://fakade.co.za) and build software under the [M-Works™](https://m-works.co.za) brand.
 
-- **Languages:** C#, Java, JavaScript, TypeScript, SQL
+- **Tshapisa** — A multi-tenant commerce platform for independent businesses.
+- **[M-Works Pages](https://m-works.co.za/pages)** — Helping small businesses get online without the cost and complexity of traditional web development.
+
+I've also built **PAM (Payroll Aggregation by M-Works)**, a platform for simplifying payroll processing, statutory reporting and payment orchestration.
+
+## What I work with
+
+- **Languages:** C#, Java, TypeScript, JavaScript, SQL
 - **Backend:** .NET, ASP.NET Core, Entity Framework Core, REST APIs, RabbitMQ
-- **Frontend:** React, Next.js, HTML5, CSS, Razor Pages
-- **Databases:** PostgreSQL, SQL Server, SQLite, MongoDB
-- **Architecture:** Modular Monoliths, Microservices, Multi-Tenancy, Distributed Systems, API Design
-- **Cloud & DevOps:** Docker, Linux, Azure DevOps, CI/CD, IIS, OpenTelemetry
-- **Observability:** Grafana, New Relic, OpenTelemetry
-- **Engineering Practices:** SOLID, Domain-Driven Design, Secure Development, Automated Testing, Agile
+- **Frontend:** React, Next.js, ASP.NET MVC, WPF, HTML, CSS
+- **Data:** PostgreSQL, SQL Server, Redis, SQLite, MongoDB
+- **Infrastructure:** AWS, Linux, Docker, Podman, Nginx, Cloudflare
+- **Engineering:** Distributed systems, multi-tenancy, API design, CI/CD, automated testing and observability
 
-## 🚀 What I'm Building
+## What I'm exploring
 
-**M-Works™**
+- AI-assisted software engineering, model evaluation and local AI models
+- Open-source technology and self-hosted infrastructure
+- Developer tooling and automation
+- Applications that make everyday life a little simpler
 
-A software engineering and product innovation brand under Fakade Innovations. I build platforms, custom applications, integrations and automation solutions that address real operational challenges.
+I enjoy experimenting with new ideas, learning how things work and turning what I learn into something useful.
 
-**Tshapisa**
+## Find me elsewhere
 
-A multi-tenant, white-label commerce and business operations platform designed to help independent businesses establish and manage their digital operations.
+- [Engineering portfolio](https://ulwazi.is-a.dev/)
+- [LinkedIn](https://www.linkedin.com/in/ulwazim/)
+- [M-Works™](https://m-works.co.za)
+- [Fakade Innovations](https://fakade.co.za)
 
-**Payroll Aggregation by M-Works (PAM)**
+Always happy to connect with people who enjoy building things.
 
-A modular payroll platform focused on simplifying payroll processing, calculations, reporting and administration.
-
-I believe in building useful software, validating ideas through real-world problems and avoiding unnecessary complexity.
-
-## 💡 Areas of Interest
-
-- AI-assisted software engineering and applied AI
-- Open-source software and self-hosted infrastructure
-- SaaS and multi-tenant platforms
-- Business process and workflow automation
-- Software architecture and distributed systems
-- Privacy, security and data ownership
-- Developer tooling and engineering productivity
-
-## 🧠 Engineering Philosophy
-
-I value maintainable architecture over unnecessary abstraction, practical solutions over technology for its own sake, and ownership over dependency.
-
-I enjoy taking complicated operational problems and turning them into software that people can actually use.
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with fellow engineers, founders and businesses working on meaningful technology.
-
-- **M-Works™:** https://m-works.co.za
-- **Fakade Innovations:** https://fakade.co.za
-- **LinkedIn:** https://www.linkedin.com/
-
-*Building practical technology from South Africa 🇿🇦*
+🇿🇦
