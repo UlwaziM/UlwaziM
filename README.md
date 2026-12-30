@@ -12,10 +12,9 @@ My background is in enterprise engineering, but my curiosity extends well beyond
 
 I founded [Fakade Innovations](https://fakade.co.za) and build software under the [M-Works™](https://m-works.co.za) brand.
 
-- **Tshapisa** — A multi-tenant commerce platform for independent businesses.
-- **[M-Works Pages](https://m-works.co.za/pages)** — Helping small businesses get online without the cost and complexity of traditional web development.
-
-I've also built **PAM (Payroll Aggregation by M-Works)**, a platform for simplifying payroll processing, statutory reporting and payment orchestration.
+- **PAM (Payroll Aggregation by M-Works)** — A payroll execution platform encompassing payroll processing, statutory compliance, reporting and payment orchestration.
+- **Tshapisa** *(in development)* — A multi-tenant, white-label commerce platform for independent businesses.
+- [**M-Works Pages**](https://m-works.co.za/pages) — An affordable website service helping small businesses establish their digital presence.
 
 ## What I work with
 
